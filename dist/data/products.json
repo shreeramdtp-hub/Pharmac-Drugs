@@ -1,0 +1,842 @@
+[
+  {
+    "id": "zoxibiya-mr",
+    "name": "Zoxibiya-MR",
+    "composition": "Etoricoxib 60 mg + Tolperisone HCl 150 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-19.webp",
+    "art": "assets/brands/zoxibiya-mr.webp",
+    "detail_page": "products/zoxibiya-mr.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "zoxibiya-gel",
+    "name": "Zoxibiya Gel",
+    "composition": "Etoricoxib I.P. 1% w/w + Linseed Oil BP 3% w/w + Methyl Salicylate I.P. 10% w/w + Manthol I.P. 5% w/w",
+    "form": "Gel",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-21.webp",
+    "art": "assets/brands/zoxibiya-gel.webp",
+    "detail_page": "products/zoxibiya-gel.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": true
+  },
+  {
+    "id": "zoxibiya-90",
+    "name": "Zoxibiya-90",
+    "composition": "Etoricoxib 90 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-20.webp",
+    "art": "assets/brands/zoxibiya-90.webp",
+    "detail_page": "products/zoxibiya-90.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "zoxibiya-th4",
+    "name": "Zoxibiya TH4",
+    "composition": "Etoricoxib 60 mg + Thiocolchicoside 4 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/zoxibiya-th4.webp",
+    "detail_page": "products/zoxibiya-th4.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "acconex-tp",
+    "name": "Acconex-TP",
+    "composition": "Aceclofenac 100 mg + Tolperisone 150 mg + Paracetamol 325 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/acconex-tp.webp",
+    "detail_page": "products/acconex-tp.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "acconex-sp",
+    "name": "Acconex-SP",
+    "composition": "Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-05.webp",
+    "art": "assets/brands/acconex-sp.webp",
+    "detail_page": "products/acconex-sp.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "acconex-mr",
+    "name": "Acconex-MR",
+    "composition": "Aceclofenac 100 mg + Tizanidine 2 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-07.webp",
+    "art": "assets/brands/acconex-mr.webp",
+    "detail_page": "products/acconex-mr.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "acconex-200-plus",
+    "name": "Acconex-200 Plus",
+    "composition": "Aceclofenac 200 mg (SR) + Rabeprazole 20 mg (EC)",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/acconex-200-plus.webp",
+    "detail_page": "products/acconex-200-plus.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "sure-flex",
+    "name": "Sure-Flex",
+    "composition": "Collagen Type II 200 mg + Sodium Hyaluronate 100 mg + Boswellia Serrata 200 mg + Chondroitin Sulphate 200 mg + Rose Hip 450 mg + Devil’s Claw 100 mg + Curcuma Longa 100 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-02.webp",
+    "art": "assets/brands/sure-flex.webp",
+    "detail_page": "products/sure-flex.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "sure-bond",
+    "name": "Sure-Bond",
+    "composition": "Cissus Quadrangularis 750 mg + Boswellia Serrata 200 mg + Withania Somnifera 200 mg + Curcuma Longa 100 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-01.webp",
+    "art": "assets/brands/sure-bond.webp",
+    "detail_page": "products/sure-bond.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "oxxocal-plus",
+    "name": "Oxxocal-Plus",
+    "composition": "CCM 1,000 mg + Zinc 12.5 mg + Magnesium 30 mg + Manganese 5.6 mg + Copper 2.5 mg + Boron 2.5 mg + Calcitriol 25 mcg + K2-7 250 mcg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-03.webp",
+    "art": "assets/brands/oxxocal-plus.webp",
+    "detail_page": "products/oxxocal-plus.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": true
+  },
+  {
+    "id": "rose-sure",
+    "name": "Rose Sure",
+    "composition": "Collagen Type II 100 mg + Glucosamine 250 mg + Chondroitin Sulfate 100 mg + Rose Hip 200 mg + Boswellia Serrata 100 mg + Hyaluronic Acid 100 mg + Methylsulfonylmethane (MSM) 100 mg + Devil’s Claw 100 mg + Moringa Oleifera 100 mg + Celery Leaves 75 mg + Curcumin 100 mg + Cissus Quadrangularis 225 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/rose-sure.webp",
+    "detail_page": "products/rose-sure.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxxonac-mr",
+    "name": "Oxxonac-MR",
+    "composition": "Eperisone Hydrochloride 50 mg + Paracetamol 500 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-17.webp",
+    "art": "assets/brands/oxxonac-mr.webp",
+    "detail_page": "products/oxxonac-mr.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "defclass-6",
+    "name": "Defclass-6",
+    "composition": "Deflazacort 6 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/defclass-6.webp",
+    "detail_page": "products/defclass-6.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxxonac-tc",
+    "name": "Oxxonac-TC",
+    "composition": "Diclofenac 50 mg + Trypsin-Chymotrypsin 50,000 AU + Paracetamol 325 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/oxxonac-tc.webp",
+    "detail_page": "products/oxxonac-tc.html",
+    "departments": [
+      "orthopaedics",
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "evocid-l",
+    "name": "Evocid-L",
+    "composition": "Enteric-coated Esomeprazole 40 mg + Sustained-release Levosulpiride 75 mg",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/evocid-l.webp",
+    "detail_page": "products/evocid-l.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "nuromac-pam",
+    "name": "Nuromac-PAM",
+    "composition": "Palmitoylethanolamide 300 mg + Standardized Red Spinach Extract 103 mg + Zeaxanthin 1 mg + Vitamin K2 50 mcg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/nuromac-pam.webp",
+    "detail_page": "products/nuromac-pam.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "nuromac-od",
+    "name": "Nuromac-OD",
+    "composition": "Methylcobalamine 1,500 mcg + Folic Acid 5 mg + Pyridoxine 20 mg + Vitamin D3 1,000 IU",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/nuromac-od.webp",
+    "detail_page": "products/nuromac-od.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": true
+  },
+  {
+    "id": "nuromac-md",
+    "name": "Nuromac-MD",
+    "composition": "Methylcobalamin 1,500 mcg + Folic Acid 5 mg + Pyridoxine HCl 3 mg + Vitamin D3 2,000 IU",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/nuromac-md.webp",
+    "detail_page": "products/nuromac-md.html",
+    "departments": [
+      "orthopaedics",
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "oxxovit-pro",
+    "name": "Oxxovit Pro",
+    "composition": "Protein powder with DHA, vitamins, minerals and antioxidants",
+    "form": "Powder",
+    "description": true,
+    "pack": "200 g",
+    "image": "assets/images/corporate-18.webp",
+    "art": "assets/brands/oxxovit-pro.webp",
+    "detail_page": "products/oxxovit-pro.html",
+    "departments": [
+      "orthopaedics",
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "feriliya",
+    "name": "Feriliya",
+    "composition": "Ferrous Ascorbate 100 mg + Folic Acid 1.5 mg + Zinc 22.5 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-35.webp",
+    "art": "assets/brands/feriliya.webp",
+    "detail_page": "products/feriliya.html",
+    "departments": [
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "feriliya-lipo",
+    "name": "Feriliya-Lipo",
+    "composition": "Ferric Pyrophosphate 30 mg + Vitamin C 50 mg + Folic Acid 300 mcg + Vitamin B12 0.75 mcg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/feriliya-lipo.webp",
+    "detail_page": "products/feriliya-lipo.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "pretain",
+    "name": "Pretain",
+    "composition": "Allylestrenol 5 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-27.webp",
+    "art": "assets/brands/pretain.webp",
+    "detail_page": "products/pretain.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": false
+  },
+  {
+    "id": "hyoplus-mf",
+    "name": "Hyoplus-MF",
+    "composition": "Hyoscine Butylbromide 10 mg + Mefenamic Acid 250 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/hyoplus-mf.webp",
+    "detail_page": "products/hyoplus-mf.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxxocid",
+    "name": "Oxxocid",
+    "composition": "Pantoprazole 40 mg + Ondansetron 4 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-29.webp",
+    "art": "assets/brands/oxxocid.webp",
+    "detail_page": "products/oxxocid.html",
+    "departments": [
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "oxxocid-dsr",
+    "name": "Oxxocid-DSR",
+    "composition": "Pantoprazole 40 mg + Domperidone 10 mg immediate release + Domperidone 20 mg SR",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/oxxocid-dsr.webp",
+    "detail_page": "products/oxxocid-dsr.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxxomin-forte",
+    "name": "Oxxomin-Forte",
+    "composition": "Ten essential and non-essential amino acids, vitamins and minerals",
+    "form": "Tablet",
+    "description": true,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/oxxomin-forte.webp",
+    "detail_page": "products/oxxomin-forte.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxxovit-z",
+    "name": "Oxxovit-Z",
+    "composition": "Multivitamin, multimineral and antioxidant",
+    "form": "Tablet",
+    "description": true,
+    "pack": "15 tablets",
+    "image": null,
+    "art": "assets/brands/oxxovit-z.webp",
+    "detail_page": "products/oxxovit-z.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "suremune",
+    "name": "Suremune",
+    "composition": "Vitamin C 100 mg + Zinc 7.5 mg + Vitamin D3 1,000 IU",
+    "form": "Chewable tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/suremune.webp",
+    "detail_page": "products/suremune.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": false
+  },
+  {
+    "id": "clivona",
+    "name": "Clivona",
+    "composition": "Intimate feminine hygiene wash",
+    "form": "Vaginal wash",
+    "description": true,
+    "pack": "100 ml",
+    "image": "assets/images/corporate-28.webp",
+    "art": "assets/brands/clivona.webp",
+    "detail_page": "products/clivona.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": false
+  },
+  {
+    "id": "neeflam-spas",
+    "name": "Neeflam-Spas",
+    "composition": "Drotaverine HCl 40 mg + Nimesulide 100 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-33.webp",
+    "art": "assets/brands/neeflam-spas.webp",
+    "detail_page": "products/neeflam-spas.html",
+    "departments": [
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "lee-tone",
+    "name": "Lee-Tone",
+    "composition": "Women’s health syrup",
+    "form": "Syrup",
+    "description": true,
+    "pack": "200 ml",
+    "image": "assets/images/corporate-26.webp",
+    "art": "assets/brands/lee-tone.webp",
+    "detail_page": "products/lee-tone.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": false
+  },
+  {
+    "id": "5-lc",
+    "name": "5-Lc",
+    "composition": "Levocetirizine Dihydrochloride 5 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-54.webp",
+    "art": "assets/brands/5-lc.webp",
+    "detail_page": "products/5-lc.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "tusmax-lm",
+    "name": "Tusmax-LM",
+    "composition": "Levocetirizine 5 mg + Montelukast 10 mg",
+    "form": "Bilayer tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-46.webp",
+    "art": "assets/brands/tusmax-lm.webp",
+    "detail_page": "products/tusmax-lm.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "tusmax-cold",
+    "name": "Tusmax-Cold",
+    "composition": "Paracetamol 500 mg + Phenylephrine HCl 5 mg + Diphenhydramine HCl 25 mg + Caffeine 30 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-49.webp",
+    "art": "assets/brands/tusmax-cold.webp",
+    "detail_page": "products/tusmax-cold.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "c2rex",
+    "name": "C2Rex",
+    "composition": "Clidinium Bromide 2.5 mg + Chlordiazepoxide HCl 5 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-52.webp",
+    "art": "assets/brands/c2rex.webp",
+    "detail_page": "products/c2rex.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "extracid-rd",
+    "name": "ExtraCid RD",
+    "composition": "Rabeprazole Sodium 20 mg + Domperidone 10 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-09.webp",
+    "art": "assets/brands/extracid-rd.webp",
+    "detail_page": "products/extracid-rd.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "extracid-dsr",
+    "name": "ExtraCid DSR",
+    "composition": "Rabeprazole Sodium 20 mg + Domperidone 10 mg immediate release + Domperidone 20 mg SR",
+    "form": "Capsule",
+    "description": false,
+    "pack": "10 capsules",
+    "image": null,
+    "art": "assets/brands/extracid-dsr.webp",
+    "detail_page": "products/extracid-dsr.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "joycid-dsr",
+    "name": "Joycid-DSR",
+    "composition": "Omeprazole 20 mg + Domperidone 30 mg SR",
+    "form": "Capsule",
+    "description": false,
+    "pack": "15 capsules",
+    "image": null,
+    "art": "assets/brands/joycid-dsr.webp",
+    "detail_page": "products/joycid-dsr.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "tozlam-0-5",
+    "name": "Tozlam-0.5",
+    "composition": "Etizolam 0.5 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-53.webp",
+    "art": "assets/brands/tozlam-0-5.webp",
+    "detail_page": "products/tozlam-0-5.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "neeflam-mr",
+    "name": "Neeflam-MR",
+    "composition": "Nimesulide 100 mg + Chlorzoxazone 250 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/neeflam-mr.webp",
+    "detail_page": "products/neeflam-mr.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "neeflam-sp",
+    "name": "Neeflam-SP",
+    "composition": "Nimesulide 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-14.webp",
+    "art": "assets/brands/neeflam-sp.webp",
+    "detail_page": "products/neeflam-sp.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "tranqnil",
+    "name": "Tranqnil",
+    "composition": "Flupentixol HCl 0.5 mg + Melitracen HCl 10 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/tranqnil.webp",
+    "detail_page": "products/tranqnil.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "37-dc",
+    "name": "37°DC",
+    "composition": "Mefenamic Acid 500 mg + Paracetamol 325 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/37-dc.webp",
+    "detail_page": "products/37-dc.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "acconex-p",
+    "name": "Acconex-P",
+    "composition": "Aceclofenac 100 mg + Paracetamol 325 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": "assets/images/corporate-04.webp",
+    "art": "assets/brands/acconex-p.webp",
+    "detail_page": "products/acconex-p.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "toxolax",
+    "name": "Toxolax",
+    "composition": "Terminalia chebula 230 mg + Croton Glium 20 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "10 tablets",
+    "image": null,
+    "art": "assets/brands/toxolax.webp",
+    "detail_page": "products/toxolax.html",
+    "departments": [],
+    "verify": true
+  },
+  {
+    "id": "promf-8",
+    "name": "ProMF 8",
+    "composition": "Melatonin 3 mg + Bifidobacterium breve 500 million CFU + Bifidobacterium infantis 500 million CFU + Bifidobacterium longum 500 million CFU + Lactobacillus acidophilus 700 million CFU + Lactobacillus casei 600 million CFU + Lactobacillus plantarum 600 million CFU + Lactobacillus rhamnosus 600 million CFU + Streptococcus thermophilus 600 million CFU",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/promf-8.webp",
+    "detail_page": "products/promf-8.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "bslpro",
+    "name": "BSLPRO",
+    "composition": "Lactic Acid Bacteria & Bifidobacteria, 5 billion CFU",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/bslpro.webp",
+    "detail_page": "products/bslpro.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "sacromac-lb",
+    "name": "Sacromac-LB",
+    "composition": "Lactobacillus rhamnosus GG 6 billion CFU + Saccharomyces boulardii 5 billion CFU + Zinc Lactate 10 mg",
+    "form": "Sachet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/sacromac-lb.webp",
+    "detail_page": "products/sacromac-lb.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "oxetech-s",
+    "name": "Oxetech-S",
+    "composition": "Sucralfate 1 g + Oxetacaine 20 mg",
+    "form": "Suspension",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/oxetech-s.webp",
+    "detail_page": "products/oxetech-s.html",
+    "departments": [],
+    "verify": true
+  },
+  {
+    "id": "nuromac-forte",
+    "name": "Nuromac-Forte",
+    "composition": "Zinc, B-complex, Vitamin A, Vitamin C and Biotin, fortified with Vitamin D3",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-13.webp",
+    "art": "assets/brands/nuromac-forte.webp",
+    "detail_page": "products/nuromac-forte.html",
+    "departments": [
+      "orthopaedics",
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "lorclass-dm",
+    "name": "Lorclass-DM",
+    "composition": "Desloratadine 5 mg + Montelukast 10 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/lorclass-dm.webp",
+    "detail_page": "products/lorclass-dm.html",
+    "departments": [],
+    "verify": false
+  },
+  {
+    "id": "extracid-40-d",
+    "name": "ExtraCid 40 D",
+    "composition": "Rabeprazole Sodium 40 mg + Domperidone 10 mg immediate release + Domperidone 20 mg SR",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-11.webp",
+    "art": "assets/brands/extracid-40-d.webp",
+    "detail_page": "products/extracid-40-d.html",
+    "departments": [
+      "orthopaedics",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "evocid-dsr",
+    "name": "Evocid-DSR",
+    "composition": "Esomeprazole 40 mg + Domperidone 30 mg SR",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/evocid-dsr.webp",
+    "detail_page": "products/evocid-dsr.html",
+    "departments": [
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "tizopod-200-dt",
+    "name": "Tizopod-200 DT",
+    "composition": "Cefpodoxime Proxetil dispersible tablets",
+    "form": "Dispersible tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-31.webp",
+    "art": "assets/brands/tizopod-200-dt.webp",
+    "detail_page": "products/tizopod-200-dt.html",
+    "departments": [
+      "gynaecology"
+    ],
+    "verify": false
+  },
+  {
+    "id": "oxxo-oz",
+    "name": "Oxxo-OZ",
+    "composition": "Ofloxacin 200 mg + Ornidazole 500 mg",
+    "form": "Tablet",
+    "description": false,
+    "pack": "",
+    "image": "assets/images/corporate-30.webp",
+    "art": "assets/brands/oxxo-oz.webp",
+    "detail_page": "products/oxxo-oz.html",
+    "departments": [
+      "gynaecology",
+      "general-medicine"
+    ],
+    "verify": false
+  },
+  {
+    "id": "virossis-75",
+    "name": "Virossis-75",
+    "composition": "Oseltamivir Capsules IP 75 mg",
+    "form": "Capsule",
+    "description": false,
+    "pack": "",
+    "image": null,
+    "art": "assets/brands/virossis-75.webp",
+    "detail_page": "products/virossis-75.html",
+    "departments": [],
+    "verify": false
+  }
+]
