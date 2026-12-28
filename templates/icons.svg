@@ -1,0 +1,13 @@
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-bone" viewBox="0 0 32 32"><path d="m11 21 10-10c2 1 5 0 5-3a3 3 0 0 0-3-3c0-3-4-4-5-1-1 2 0 3 0 3L8 17s-1-1-3 0c-3 1-2 5 1 5a3 3 0 0 0 3 3c3 0 4-3 2-4Z"/></symbol>
+<symbol id="i-flower" viewBox="0 0 32 32"><path d="M16 27V16m0 7c-6 0-10-4-10-9 4 0 8 2 10 6m0 1c6 0 10-4 10-9-4 0-8 2-10 6"/><path d="M16 17c-5-3-6-8 0-13 6 5 5 10 0 13Z"/></symbol>
+<symbol id="i-baby" viewBox="0 0 32 32"><circle cx="16" cy="17" r="10"/><path d="M16 7c-2-5 5-6 4-1s-4 4-4 1M6 14c-4-2-5 5 0 5m20-5c4-2 5 5 0 5M12 15h.1m7.9 0h.1M12 21c2 2 6 2 8 0"/></symbol>
+<symbol id="i-heart" viewBox="0 0 32 32"><path d="M16 27 5 17C-4 7 10 0 16 9c6-9 20-2 11 8L16 27Z"/><path d="M7 16h5l2-4 4 9 2-5h5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+</defs></svg>
